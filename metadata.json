@@ -1,0 +1,6 @@
+{
+  "name": "حساباتي - إدارة اليوميات والمصاريف",
+  "description": "برنامج بسيط وعملي لإدارة اليوميات، السهرات، السلف الأسبوعية، والمصاريف الشخصية مع حساب التصفية والرصيد الفعلي.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
